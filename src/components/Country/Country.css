@@ -1,0 +1,16 @@
+
+
+.country{
+    border: 2px solid purple;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 20px;
+}
+.btn{
+    background: rgb(156, 165, 216);
+
+}
+
+.country-visited{
+    background-color: rgb(174, 174, 201);
+}
